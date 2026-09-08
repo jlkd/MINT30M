@@ -1,0 +1,5 @@
+benchmark_root: /home/jykd/LIBERO/libero/libero
+bddl_files: /home/jykd/LIBERO/libero/libero/bddl_files
+init_states: /home/jykd/LIBERO/libero/libero/init_files
+datasets: /home/jykd/VLA-Mint
+assets: /home/jykd/LIBERO/libero/libero/assets
